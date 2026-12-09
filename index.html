@@ -296,6 +296,21 @@ input:focus, button:focus-visible { outline: none; }
       <a href="clock.html" class="tag-chip px-3 py-1.5 rounded-full text-xs font-medium border border-slate-700 text-slate-400 hover:text-white hover:border-cyan-500/50 transition">Put the Clock On It</a>
       <a href="tracker.html" class="tag-chip px-3 py-1.5 rounded-full text-xs font-medium border border-slate-700 text-slate-400 hover:text-white hover:border-cyan-500/50 transition">Regional Data Tracker</a>
       <a href="#podcast-card" class="tag-chip px-3 py-1.5 rounded-full text-xs font-medium border border-slate-700 text-slate-400 hover:text-white hover:border-cyan-500/50 transition">The Axis Frequency &amp; Specials</a>
+      <button type="button" id="claim-btn" aria-expanded="false" aria-controls="claim-panel" class="tag-chip px-3 py-1.5 rounded-full text-xs font-medium border border-slate-700 text-slate-400 hover:text-white hover:border-cyan-500/50 transition">What we claim &#9662;</button>
+    </div>
+
+    <!-- What we claim (opens from button) -->
+    <div id="claim-panel" class="max-w-2xl mx-auto mb-12 hidden">
+      <div class="card-border rounded-xl p-5 text-left">
+        <p class="font-mono text-[10px] tracking-[.22em] text-gold-accent mb-3">WHAT WE CLAIM, AND WHAT WE DON'T</p>
+        <ul class="font-body text-sm leading-relaxed text-slate-300/90 space-y-2 list-disc pl-5">
+          <li>We use published figures and say where each one comes from. Every score carries a tag: sourced, estimate, or open.</li>
+          <li>Domestic before Continental is a sequencing theory we are testing, not a proven rule. The Lift Test is a draft score, and it will change as we learn.</li>
+          <li>A blank in our tracker is a starting point for a count. We read it as not reported, and only the authority can confirm what is behind it.</li>
+          <li>Anything not written on our pages is not our finding. Summaries made elsewhere, including by AI tools, may add details we never wrote.</li>
+          <li>We are independent and not affiliated with any authority or airline. If we have something wrong, tell us and we will correct it in public.</li>
+        </ul>
+      </div>
     </div>
 
     <!-- Glow Divider -->
@@ -1040,6 +1055,10 @@ window.addEventListener('load', () => {
     }
   });
 });
+</script>
+<script>
+(function(){var b=document.getElementById('claim-btn'),p=document.getElementById('claim-panel');if(!b||!p)return;
+b.addEventListener('click',function(){var h=p.classList.toggle('hidden');b.setAttribute('aria-expanded',h?'false':'true');b.innerHTML=h?'What we claim &#9662;':'What we claim &#9652;';});})();
 </script>
 </body>
 </html>
