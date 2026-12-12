@@ -313,9 +313,14 @@ input:focus, button:focus-visible { outline: none; }
     <h2 class="font-display text-xl font-semibold text-white mb-3">Uganda: Entebbe, published by UCAA</h2>
     <p class="text-sm text-slate-300/90 leading-relaxed mb-4">Thank you, UCAA, for publishing Entebbe's traffic data on your Statistics page and for sharing figures at your Stakeholders Engagement Breakfast. Entebbe is a good example of what a published count looks like.</p>
     <div class="card-border rounded-xl p-5">
-      <p class="font-mono text-[10px] tracking-[.22em] text-gold-accent mb-3">COMING ONCE UCAA CONFIRMS</p>
-      <p class="text-sm text-slate-300/90 leading-relaxed">We are asking UCAA how it would like its figures shown, so we have not reproduced its tables here. We will add Entebbe's figures, with credit, once UCAA confirms. In the meantime, you can find them on the UCAA Statistics page.</p>
-      <p class="text-[11px] text-slate-500 mt-3 leading-relaxed">Kabalega International Airport has no row in the UCAA file we found, and we have found no other airfield rows. Status: not yet published, as far as we have found. Only UCAA can confirm. Opinions on this page are ours and do not reflect those of UCAA.</p>
+      <p class="font-mono text-[10px] tracking-[.22em] text-gold-accent mb-3">WHAT UCAA PUBLISHES, AND WHERE</p>
+      <div class="overflow-x-auto"><table class="w-full text-left"><thead><tr class="border-b border-white/10 text-[10px] uppercase tracking-wider text-slate-500"><th class="py-2 pr-3 font-medium">What</th><th class="py-2 pr-3 font-medium">Period</th><th class="py-2 font-medium">Where</th></tr></thead><tbody>
+<tr class="border-b border-white/5 align-top"><td class="py-2 pr-3 text-sm text-white">Entebbe traffic data: aircraft movements, passengers, cargo</td><td class="py-2 pr-3 text-xs text-slate-400">Series from 1991 to December 2025</td><td class="py-2 text-xs text-slate-400">UCAA Statistics page, <a href="https://www.caa.go.ug" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300">caa.go.ug</a></td></tr>
+<tr class="border-b border-white/5 align-top"><td class="py-2 pr-3 text-sm text-white">Entebbe comparison with the same months of 2025: international and domestic passengers, transit, cargo imports and exports, movements, overflights</td><td class="py-2 pr-3 text-xs text-slate-400">January to October 2026</td><td class="py-2 text-xs text-slate-400">UCAA slide, Stakeholders Engagement Breakfast, 9 December 2026, shared on UCAA's channels</td></tr>
+<tr class="align-top"><td class="py-2 pr-3 text-sm text-white">Kabalega and other airfields</td><td class="py-2 pr-3 text-xs text-slate-400">None found</td><td class="py-2 text-xs text-slate-400">Only UCAA can confirm</td></tr>
+</tbody></table></div>
+      <p class="text-sm text-slate-300/90 leading-relaxed mt-4">We are asking UCAA how it would like its figures shown, so we point to them here and do not reproduce its tables. We will add Entebbe's figures, with credit, once UCAA confirms.</p>
+      <p class="text-[11px] text-slate-500 mt-3 leading-relaxed">Status for Kabalega: not yet published, as far as we have found. Only UCAA can confirm. Opinions on this page are ours and do not reflect those of UCAA.</p>
     </div>
   </section>
 
@@ -326,7 +331,7 @@ input:focus, button:focus-visible { outline: none; }
 
   <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
     <h2 class="font-display text-xl font-semibold text-white mb-3">For authorities, operators and handlers</h2>
-    <p class="text-sm text-slate-300/90 leading-relaxed mb-4">If you run or serve an airport or airstrip, you are welcome to correct a row or send us figures. The download includes a one-page submission sheet: one row per airport per month, with passengers, cargo loaded and offloaded, and main goods. Leave a cell empty if a figure is not available, and tell us so.</p>
+    <p class="text-sm text-slate-300/90 leading-relaxed mb-4">If you run or serve an airport or airstrip, you are welcome to correct a row or tell us what is missing. If you would like to send figures regularly, ask us for the Strip Log, described further down this page. If a figure is not available, tell us so, and we will show it as not recorded and never as a zero.</p>
     <p class="mb-6"><a href="AeroAxisLink_Regional_Data_Tracker_v0.1.xlsx" download class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/10 transition"><i data-lucide="download" class="w-3.5 h-3.5"></i> Download the tracker (Excel, v0.1)</a></p>
     <form onsubmit="handleCorrection(event)" action="https://formspree.io/f/xdekkoee" method="POST" class="space-y-3">
       <input type="hidden" name="form_type" value="Data tracker: correction or submission">
@@ -344,6 +349,20 @@ input:focus, button:focus-visible { outline: none; }
     </ul>
     <div class="rounded-xl border border-white/10 p-4"><p class="text-xs text-slate-500">No corrections logged yet.</p></div>
     <p class="text-[11px] text-slate-600 mt-4">Contact: <a href="mailto:aeroaxislink@gmail.com" class="text-cyan-400 hover:text-cyan-300">aeroaxislink@gmail.com</a>. This tracker is compiled by Aero Axis Link from public reports. The figures belong to the publishing institutions. It is not an official statistic.</p>
+  </section>
+
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+    <h2 class="font-display text-xl font-semibold text-white mb-3">Aero Axis Link Logs <span class="font-mono text-xs text-gold-accent align-middle ml-1">A<sup>2</sup>L<sup>2</sup></span></h2>
+    <p class="text-sm text-slate-300/90 leading-relaxed mb-4">The Strip Log is a one-page monthly log for airstrips whose rows are blank today. A strip, handler, operator, county or authority would fill in a few counts, say where the figures came from, and say whether we may publish them. We use a log only with the host's permission, and we publish only what is allowed, with credit and the source on every line. Any figure can be corrected or withdrawn. A blank is never read as a zero.</p>
+    <div class="card-border rounded-xl p-5">
+      <p class="font-mono text-[10px] tracking-[.22em] text-gold-accent mb-3">SEE WHAT WE WOULD ASK, DRAFT VERSION 0.1</p>
+      <p class="text-sm text-slate-300/90 leading-relaxed mb-4">Example rows in grey are illustrative only. If this would help your strip, tell us and we will send the fillable version.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="Aero_Axis_Link_Strip_Log_Sample_v0.1.pdf" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/10 transition"><i data-lucide="file-text" class="w-3.5 h-3.5"></i> View the sample (PDF)</a>
+        <a href="mailto:aeroaxislink@gmail.com?subject=Strip%20Log%3A%20fillable%20version" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/10 transition"><i data-lucide="mail" class="w-3.5 h-3.5"></i> Request the fillable version</a>
+      </div>
+      <p class="text-[11px] text-slate-500 mt-3 leading-relaxed">This log is compiled from figures supplied by the strip and is not an official statistic.</p>
+    </div>
   </section>
 
   <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-4">
